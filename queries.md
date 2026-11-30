@@ -65,6 +65,28 @@ OPERADORAS = {
         "@DigaOi"
     ],
 
+   "Vivo": [
+        "Vivo",
+        "vivo",
+        "VIVO",
+        "@vivobr",
+    ],
+
+   "Claro": [
+        "Claro",
+        "claro",
+        "CLARO",
+        "@ClaroBrasil",
+    ],
+
+   "TIM": [
+        "tim",
+        "Tim",
+        "TIM",
+        "@TIMBrasil",
+    ],
+
+
     "NIO": [
         "NIO",
         "nio",
