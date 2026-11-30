@@ -58,8 +58,8 @@ Both tasks were annotated by two annotators using a consensus-based approach: la
 |:---:|:---:|---|---:|---:|
 | 0 | – | Not a telecommunications problem | 2,657 | 47.75% (of all tweets) |
 | 1 | 0 | Signal and connection quality | 2,174 | 74.73% |
-| 1 | 1 | Customer service and support | 366 | 12.58% |
-| 1 | 2 | Billing and financial issues | 135 | 4.64% |
+| 1 | 1 | Billing and financial issues | 366 | 12.58% |
+| 1 | 2 | Customer service and support | 135 | 4.64% |
 | 1 | 3 | Marketing and promotional offers (spam) | 124 | 4.26% |
 | 1 | 4 | Other | 110 | 3.78% |
 
