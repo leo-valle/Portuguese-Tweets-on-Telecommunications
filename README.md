@@ -72,7 +72,7 @@ Both tasks were annotated by two annotators using a consensus-based approach: la
 | Column | Description |
 |---|---|
 | `[text]` | Tweet text |
-| `[class 3]` | binary and multiclass label |
+| `[labels]` | binary and multiclass label |
 
 
 ### Ethics and Privacy
