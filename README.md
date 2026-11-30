@@ -4,7 +4,7 @@ Dataset, code, and baseline experiments for the paper **"[Paper title]"**, [subm
 
 - **Authors:** Leonardo Vercosa de Oliveira Valle and Sarah Negreiros de Carvalho Leite
 - **Paper:** [DOI / link]
-- **Dataset: dataset_X_anonimizado.csv
+- **Dataset:** dataset_X_anonimizado.csv
 
 ## Overview
 
